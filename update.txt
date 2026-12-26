@@ -1,8 +1,8 @@
-code=38
-name=0.35
-apk=https://github.com/Dan-droid-A-113/talkpoint-updates/releases/download/v0.35/talkpoint-0.35.apk
-size=37826230
-sha256=4bd383d8b9b778443f1afb41b5fc7582a814a2de886c7430fd2f8e031df04205
+code=39
+name=0.35.1
+apk=https://github.com/Dan-droid-A-113/talkpoint-updates/releases/download/v0.35.1/talkpoint-0.35.1.apk
+size=37826234
+sha256=7d2d526ee6dcc3d8fe1510d0e909dd5696208864b38608bcff87b61e742e58a8
 new=The circle at the top and the words Talkpoint shows are clear glass now, also without the dynamic island: a small capsule, right under the camera
 new="Tap submit" works when the button is further down the page. Talkpoint goes there by itself, and asks before it presses what sends, pays or deletes
 new="Scroll down until you see contact us", "submit the form", "look further down"
